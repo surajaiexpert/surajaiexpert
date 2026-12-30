@@ -42,4 +42,4 @@ Python | Java | SQL | Git | Linux | Machine Learning
 
 ### Connect
 - GitHub: https://github.com/surajaiexpert
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: linkedin.com/in/suraj-jakkan
